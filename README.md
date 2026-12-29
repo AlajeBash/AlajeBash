@@ -2,50 +2,39 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="Bashir Sani — Software Engineer, Systems Architect & Founder at Aminai Technologies" src="./assets/banner-dark.svg" width="100%" />
+    <img alt="Bashir Sani — Software Engineer & Computer Engineer" src="./assets/banner-dark.svg" width="100%" />
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://www.aminaitech.com"><img src="https://img.shields.io/badge/Aminai_Technologies-062046?style=for-the-badge&logo=vercel&logoColor=10B981" alt="Aminai Technologies" /></a>
   <a href="https://www.linkedin.com/in/alajeebash"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/Alaji_Bash"><img src="https://img.shields.io/badge/X_(@Alaji__Bash)-0F172A?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://github.com/AminaiTech"><img src="https://img.shields.io/badge/GitHub_Org-10B981?style=for-the-badge&logo=github&logoColor=white" alt="AminaiTech GitHub" /></a>
   <a href="mailto:alajebash@gmail.com"><img src="https://img.shields.io/badge/Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.aminaitech.com"><img src="https://img.shields.io/badge/Aminai_Tech-062046?style=for-the-badge&logo=github&logoColor=10B981" alt="Aminai Technologies" /></a>
 </p>
 
 ---
 
 ### About Me
 
-I'm **Bashir Sani** — a Computer Engineer, full-stack systems architect, and founder of **[Aminai Technologies](https://www.aminaitech.com)**. I design and ship production software platforms, multi-tenant SaaS systems, cross-platform mobile apps, AI-assisted developer tools, and embedded IoT solutions built for real-world operational reliability.
+Hi, I'm **Bashir Sani** — a Computer Engineer and full-stack software developer passionate about turning practical, real-world problems into reliable software and hardware systems.
 
-- **Building** enterprise operations, education, hospitality, and clean-energy software platforms under **[@AminaiTech](https://github.com/AminaiTech)**
-- **Engineering** across the full stack — from **Next.js / NestJS / Django / Flutter** applications to **Docker, Caddy, Cloudflare, and Oracle Cloud** production infrastructure
-- **Exploring** practical AI workflows, developer tooling, and resilient offline-first architectures
-- **Roots in hardware & leadership:** Computer Engineering at Cyprus International University — former President of the CIU Computer Science Engineering Club, Robotics Team contributor, and Captain of the CIU Fire Fighter Project
+- **What I build:** Full-stack web platforms, cross-platform mobile apps, AI-powered developer tools, and embedded IoT/robotics systems
+- **Day work:** Founder & systems engineer at **[Aminai Technologies](https://www.aminaitech.com)** ([@AminaiTech](https://github.com/AminaiTech)), building SaaS, operations, and clean-energy software
+- **Currently exploring:** Applied AI/LLM tooling, offline-first architectures, and clean DevOps automation
+- **Background:** Computer Engineering at Cyprus International University — former President of the CIU Computer Science Engineering Club, CIU Robotics Team contributor, and Captain of the CIU Fire Fighter Project
 
 ---
 
-### What I'm Building
+### Featured Personal Projects
 
-#### Flagship Platforms at [Aminai Technologies](https://www.aminaitech.com)
-
-| Platform | Focus | Core Stack |
-| :--- | :--- | :--- |
-| **[Aminai AOP](https://erp.aminaitech.com)** & **[Trust Portal](https://verify.aminaitech.com)** | Enterprise Operations Platform (ERP, finance, HR, CRM, SaaS control plane) & cryptographic document verification | `Next.js` `NestJS` `Prisma` `PostgreSQL` `Caddy` |
-| **AcaFort** | Multi-tenant school management, administration & public school web platform | `Django` `Flutter` `PostgreSQL` `Oracle Cloud` |
-| **ChopRest** | Restaurant, food court & hospitality POS ecosystem | `Flutter` `TypeScript` `Cloudflare Workers` |
-| **AminaiVolt & BuildOps** | Clean-power/solar telemetry & construction operations suites | `TypeScript` `Next.js` `Prisma` `IoT` |
-
-#### Featured Open-Source & Hardware Repositories
-
-| Repository | Description | Stack |
+| Repository | What It Does | Stack |
 | :--- | :--- | :--- |
 | **[debugbit](https://github.com/AlajeBash/debugbit)** | Local-first browser extension capturing real-time client telemetry with Gemini AI bug diagnostics inside Chrome DevTools | `TypeScript` `Chrome DevTools` `Gemini` |
-| **[Gradle-Doctor](https://github.com/AlajeBash/Gradle-Doctor)** | Developer utility for diagnosing and resolving Gradle build issues | `TypeScript` |
+| **[Gradle-Doctor](https://github.com/AlajeBash/Gradle-Doctor)** | Developer utility for diagnosing and resolving Gradle build issues | `TypeScript` `CLI` |
 | **[FireFighter](https://github.com/AlajeBash/FireFighter)** | Autonomous firefighting robot project (CIU Fire Fighter Project) | `Embedded C/C++` `Robotics` |
 | **[smart_home_project](https://github.com/AlajeBash/smart_home_project)** | IoT smart-home mobile & automation control system | `Flutter` `Dart` `IoT` |
+| **[2023_Summer_Cpp_Challenge](https://github.com/AlajeBash/2023_Summer_Cpp_Challenge)** | Curated collection of 100 C++ programming exercises for fundamentals & problem-solving | `C++` |
 
 ---
 
@@ -74,5 +63,5 @@ I'm **Bashir Sani** — a Computer Engineer, full-stack systems architect, and f
 ---
 
 <p align="center">
-  <sub>Open to collaborating on ambitious engineering systems, SaaS architecture, AI developer tools, and impactful hardware/software projects.</sub>
+  <sub>Always open to collaborating on interesting open-source tools, systems engineering, AI workflows, and hardware/IoT projects.</sub>
 </p>

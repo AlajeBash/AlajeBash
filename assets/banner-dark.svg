@@ -1,4 +1,4 @@
-<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bashir Sani — Software Engineer, Systems Architect &amp; Founder at Aminai Technologies">
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bashir Sani — Software Engineer &amp; Computer Engineer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#061224"/>
@@ -46,9 +46,9 @@
     </g>
 
     <!-- Status pill -->
-    <rect x="56" y="42" width="292" height="28" rx="14" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.38" stroke-width="1"/>
+    <rect x="56" y="42" width="276" height="28" rx="14" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.38" stroke-width="1"/>
     <circle cx="74" cy="56" r="4" fill="#10B981"/>
-    <text x="86" y="60.5" fill="#A7F3D0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4">FOUNDER @ AMINAI TECHNOLOGIES</text>
+    <text x="86" y="60.5" fill="#A7F3D0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4">SOFTWARE &amp; COMPUTER ENGINEER</text>
 
     <!-- Name -->
     <text x="56" y="132" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1">Bashir Sani</text>
@@ -57,7 +57,7 @@
     <rect x="56" y="148" width="420" height="3" rx="1.5" fill="url(#accentLine)"/>
 
     <!-- Subtitle -->
-    <text x="56" y="184" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">Software Engineer · Systems Architect · Computer Engineer</text>
+    <text x="56" y="184" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">Building full-stack systems, mobile apps, AI tools &amp; embedded IoT</text>
 
     <!-- Focus domain pills -->
     <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">
@@ -78,7 +78,7 @@
     </g>
 
     <!-- Handle watermark bottom right -->
-    <text x="1144" y="246" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">@AlajeBash · aminaitech.com</text>
+    <text x="1144" y="246" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">github.com/AlajeBash</text>
   </g>
   <rect x="0.5" y="0.5" width="1199" height="279" rx="15.5" stroke="#1E293B"/>
 </svg>
