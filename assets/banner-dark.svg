@@ -1,0 +1,84 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bashir Sani — Software Engineer, Systems Architect &amp; Founder at Aminai Technologies">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#061224"/>
+      <stop offset="55%" stop-color="#0B1B36"/>
+      <stop offset="100%" stop-color="#07182B"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="60%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowGreen" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 70) rotate(130) scale(340 240)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 250) rotate(-25) scale(320 200)">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect width="1200" height="280" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
+    <rect width="1200" height="280" fill="url(#grid)"/>
+    <rect width="1200" height="280" fill="url(#glowGreen)"/>
+    <rect width="1200" height="280" fill="url(#glowBlue)"/>
+
+    <!-- Subtle geometric circuit accent on right -->
+    <g opacity="0.55" stroke-linecap="round">
+      <path d="M 885 52 H 965 L 995 82 H 1125" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.5"/>
+      <path d="M 920 120 H 1015 L 1045 150 H 1148" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.5"/>
+      <path d="M 860 198 H 950 L 982 166 H 1090" stroke="#10B981" stroke-opacity="0.32" stroke-width="1.5"/>
+      <circle cx="885" cy="52" r="3.5" fill="#10B981"/>
+      <circle cx="1125" cy="82" r="3.5" fill="#10B981"/>
+      <circle cx="920" cy="120" r="3.5" fill="#38BDF8"/>
+      <circle cx="1148" cy="150" r="3.5" fill="#38BDF8"/>
+      <circle cx="860" cy="198" r="3.5" fill="#10B981"/>
+      <circle cx="1090" cy="166" r="3.5" fill="#38BDF8"/>
+    </g>
+
+    <!-- Status pill -->
+    <rect x="56" y="42" width="292" height="28" rx="14" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.38" stroke-width="1"/>
+    <circle cx="74" cy="56" r="4" fill="#10B981"/>
+    <text x="86" y="60.5" fill="#A7F3D0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4">FOUNDER @ AMINAI TECHNOLOGIES</text>
+
+    <!-- Name -->
+    <text x="56" y="132" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1">Bashir Sani</text>
+
+    <!-- Accent divider -->
+    <rect x="56" y="148" width="420" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+    <!-- Subtitle -->
+    <text x="56" y="184" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">Software Engineer · Systems Architect · Computer Engineer</text>
+
+    <!-- Focus domain pills -->
+    <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">
+      <rect x="56" y="210" width="136" height="30" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+      <text x="124" y="229.5" text-anchor="middle" fill="#E2E8F0">Full-Stack SaaS</text>
+
+      <rect x="202" y="210" width="128" height="30" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+      <text x="266" y="229.5" text-anchor="middle" fill="#E2E8F0">Mobile &amp; Flutter</text>
+
+      <rect x="340" y="210" width="134" height="30" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+      <text x="407" y="229.5" text-anchor="middle" fill="#E2E8F0">Cloud &amp; DevOps</text>
+
+      <rect x="484" y="210" width="114" height="30" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+      <text x="541" y="229.5" text-anchor="middle" fill="#E2E8F0">AI Systems</text>
+
+      <rect x="608" y="210" width="136" height="30" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+      <text x="676" y="229.5" text-anchor="middle" fill="#E2E8F0">IoT &amp; Robotics</text>
+    </g>
+
+    <!-- Handle watermark bottom right -->
+    <text x="1144" y="246" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">@AlajeBash · aminaitech.com</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="15.5" stroke="#1E293B"/>
+</svg>

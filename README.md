@@ -1,59 +1,78 @@
-# Hi there! 👋 I'm Bashir Sani
-Welcome to my GitHub profile! I'm a computer engineering student at Cyprus International University with a passion for leveraging technology to solve real-world problems. I specialize in software development, mobile/desktop applications, and IoT systems, with experience across a wide range of programming languages and frameworks.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img alt="Bashir Sani — Software Engineer, Systems Architect & Founder at Aminai Technologies" src="./assets/banner-dark.svg" width="100%" />
+  </picture>
+</p>
 
-# 💫 About Me:
-- ## 🎓 Education:
-  I’m pursuing a degree in Computer Engineering at Cyprus International University, where I’ve built a strong foundation in programming, computer architecture, and algorithms.
-
-- ## 💻 Skills:
-  - Programming Languages: C++, C#, Python, Java, JavaScript, Dart, HTML, CSS.
-  - Frameworks & Tools: Flutter, Firebase, ESP32, Arduino, and more.
-
-
-- ## 🤖 Extracurricular Activities:
-  - Current President of CIU Computer Science Engineering Club.
-  - Contributing to the CIU Robotics Team to build innovative projects.
-  - Captain CIU Fire Fighter Project
-  
-- ## 🌟 Passions:
-  I enjoy staying updated with the latest tech trends and applying my skills to impactful projects. From mobile apps to smart IoT systems, I aim to create solutions that matter.
-
-- ## 📚 Learning Goals
-  - Dive deeper into AI and Machine Learning for predictive and intelligent systems.
-  - Expand my knowledge of backend development with frameworks like Node.js and Django.
-  - Collaborate on open-source projects to contribute and learn from the global developer community.
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/Linkedin-%231877F2.svg?logo=LinkedIn&logoColor=white)](www.linkedin.com/in/alajeebash) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/alajiibash) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/alaji_bash_) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/Alaji_Bash) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)  ![Flutter](https://img.shields.io/badge/flutter-2.10.5-green.svg?style=for-the-badge&logo=flutter&logoColor=white)  ![Dart](https://img.shields.io/badge/Dart-3.5-green.svg?style=for-the-badge&logo=dart&logoColor=blue)
-
-
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=AlajeBash&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=AlajeBash&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AlajeBash&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=AlajeBash&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-### 😂 Random Dev Meme
-<img src="https://random-memer.herokuapp.com/" width="512px"/>
+<p align="center">
+  <a href="https://www.aminaitech.com"><img src="https://img.shields.io/badge/Aminai_Technologies-062046?style=for-the-badge&logo=vercel&logoColor=10B981" alt="Aminai Technologies" /></a>
+  <a href="https://www.linkedin.com/in/alajeebash"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/Alaji_Bash"><img src="https://img.shields.io/badge/X_(@Alaji__Bash)-0F172A?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://github.com/AminaiTech"><img src="https://img.shields.io/badge/GitHub_Org-10B981?style=for-the-badge&logo=github&logoColor=white" alt="AminaiTech GitHub" /></a>
+  <a href="mailto:alajebash@gmail.com"><img src="https://img.shields.io/badge/Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
-<!-- ![](https://visitcount.itsvg.in/api?id=AlajeBash&icon=0&color=0)](https://visitcount.itsvg.in) -->
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### About Me
 
-<!--## Visit My LinkedIn Account
-<script src="https://platform.linkedin.com/badges/js/profile.js" async defer type="text/javascript"></script>
-<div class="badge-base LI-profile-badge" data-locale="en_US" data-size="medium" data-theme="dark" data-type="HORIZONTAL" data-vanity="alajeebash" data-version="v1"><a class="badge-base__link LI-simple-link" img src="https://cy.linkedin.com/in/alajeebash?trk=profile-badge">Bashir Sani</a></div>-->
-              
-<a href="https://visitcount.itsvg.in">
-  <img src="https://visitcount.itsvg.in/api?id=Abba&label=Profile%20Views&color=12&icon=5&pretty=true" />
-</a>
+I'm **Bashir Sani** — a Computer Engineer, full-stack systems architect, and founder of **[Aminai Technologies](https://www.aminaitech.com)**. I design and ship production software platforms, multi-tenant SaaS systems, cross-platform mobile apps, AI-assisted developer tools, and embedded IoT solutions built for real-world operational reliability.
+
+- **Building** enterprise operations, education, hospitality, and clean-energy software platforms under **[@AminaiTech](https://github.com/AminaiTech)**
+- **Engineering** across the full stack — from **Next.js / NestJS / Django / Flutter** applications to **Docker, Caddy, Cloudflare, and Oracle Cloud** production infrastructure
+- **Exploring** practical AI workflows, developer tooling, and resilient offline-first architectures
+- **Roots in hardware & leadership:** Computer Engineering at Cyprus International University — former President of the CIU Computer Science Engineering Club, Robotics Team contributor, and Captain of the CIU Fire Fighter Project
+
+---
+
+### What I'm Building
+
+#### Flagship Platforms at [Aminai Technologies](https://www.aminaitech.com)
+
+| Platform | Focus | Core Stack |
+| :--- | :--- | :--- |
+| **[Aminai AOP](https://erp.aminaitech.com)** & **[Trust Portal](https://verify.aminaitech.com)** | Enterprise Operations Platform (ERP, finance, HR, CRM, SaaS control plane) & cryptographic document verification | `Next.js` `NestJS` `Prisma` `PostgreSQL` `Caddy` |
+| **AcaFort** | Multi-tenant school management, administration & public school web platform | `Django` `Flutter` `PostgreSQL` `Oracle Cloud` |
+| **ChopRest** | Restaurant, food court & hospitality POS ecosystem | `Flutter` `TypeScript` `Cloudflare Workers` |
+| **AminaiVolt & BuildOps** | Clean-power/solar telemetry & construction operations suites | `TypeScript` `Next.js` `Prisma` `IoT` |
+
+#### Featured Open-Source & Hardware Repositories
+
+| Repository | Description | Stack |
+| :--- | :--- | :--- |
+| **[debugbit](https://github.com/AlajeBash/debugbit)** | Local-first browser extension capturing real-time client telemetry with Gemini AI bug diagnostics inside Chrome DevTools | `TypeScript` `Chrome DevTools` `Gemini` |
+| **[Gradle-Doctor](https://github.com/AlajeBash/Gradle-Doctor)** | Developer utility for diagnosing and resolving Gradle build issues | `TypeScript` |
+| **[FireFighter](https://github.com/AlajeBash/FireFighter)** | Autonomous firefighting robot project (CIU Fire Fighter Project) | `Embedded C/C++` `Robotics` |
+| **[smart_home_project](https://github.com/AlajeBash/smart_home_project)** | IoT smart-home mobile & automation control system | `Flutter` `Dart` `IoT` |
+
+---
+
+### Tech Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | `TypeScript` · `Python` · `Dart` · `C++` · `C` · `C#` · `Java` · `SQL` |
+| **Web & Mobile** | `Next.js` · `React` · `Flutter` · `Tailwind CSS` |
+| **Backend & Data** | `NestJS` · `Node.js` · `Django` · `Prisma` · `PostgreSQL` · `MySQL` · `Firebase` |
+| **Cloud & DevOps** | `Docker` · `Oracle Cloud` · `Cloudflare Workers & Pages` · `Caddy` · `Linux` · `GitHub Actions` |
+| **AI & Embedded** | `Gemini API` · `LLM Tooling` · `ESP32` · `Arduino` · `Robotics` |
+
+---
+
+### GitHub Snapshot
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img alt="GitHub Snapshot for AlajeBash" src="./assets/stats-dark.svg" width="100%" />
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  <sub>Open to collaborating on ambitious engineering systems, SaaS architecture, AI developer tools, and impactful hardware/software projects.</sub>
+</p>
